@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>icons</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            color: white;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* Dark Blue Deep Gradient */
+            background: linear-gradient(-45deg, #000428, #004e92, #000c24, #002c52);
+            background-size: 400% 400%;
+            animation: gradientBG 12s ease infinite;
+            overflow-x: hidden;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.07);
+            backdrop-filter: blur(12px);
+            padding: 60px 40px;
+            border-radius: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+            display: inline-block;
+        }
+
+        .word-container {
+            margin: 20px 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .word {
+            display: flex;
+            align-items: center;
+            margin: 10px;
+        }
+
+        /* Ensuring icons have enough space to animate without clipping */
+        i {
+            margin: 0 8px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="word-container">
+            <div class="word">
+                <i class="fa-solid fa-r fa-beat-fade fa-2xl" style="color: rgb(255, 212, 59);"></i>
+                <i class="fa-solid fa-a fa-sm fa-beat" style="color: rgb(177, 151, 252);"></i>
+                <i class="fa-solid fa-f fa-lg fa-bounce" style="color: rgb(99, 230, 190);"></i>
+                <i class="fa-solid fa-a fa-sm fa-beat" style="color: rgb(177, 151, 252);"></i>
+                <i class="fa-solid fa-e fa-2xl fa-shake" style="color: rgb(255, 212, 59);"></i>
+                <i class="fa-solid fa-l fa-lg fa-flip" style="color: rgb(177, 151, 252);"></i>
+            </div>
+        </div>
+
+        <div class="word-container">
+            <div class="word">
+                <i class="fa-solid fa-d fa-xs fa-fade" style="color: rgb(255, 212, 59);"></i>
+                <i class="fa-solid fa-o fa-spin fa-2xs" style="color: rgb(177, 151, 252);"></i>
+                <i class="fa-solid fa-m fa-2xl fa-beat" style="color: rgb(255, 212, 59);"></i>
+                <i class="fa-solid fa-i fa-bounce fa-xs" style="color: rgb(255, 212, 59);"></i>
+                <i class="fa-solid fa-n fa-fade fa-2xl" style="color: rgb(177, 151, 252);"></i>
+                <i class="fa-solid fa-i fa-bounce fa-xs" style="color: rgb(255, 212, 59);"></i>
+                <i class="fa-solid fa-n fa-fade fa-xs" style="color: rgb(177, 151, 252);"></i>
+                <i class="fa-solid fa-c fa-spin-pulse fa-2xl" style="color: rgb(177, 151, 252);"></i>
+            </div>
+        </div>
+
+        <div class="word-container">
+            <div class="word">
+                <i class="fa-solid fa-c fa-spin-pulse fa-2xl" style="color: rgb(177, 151, 252);"></i>
+                <i class="fa-solid fa-o fa-spin fa-2xs" style="color: rgb(177, 151, 252);"></i>
+                <i class="fa-solid fa-m fa-2xl fa-beat-fade" style="color: rgb(255, 212, 59);"></i>
+                <i class="fa-solid fa-a fa-sm fa-beat" style="color: rgb(177, 151, 252);"></i>
+                <i class="fa-solid fa-r fa-beat-fade fa-2xl" style="color: rgb(255, 212, 59);"></i>
+                <i class="fa-solid fa-g fa-shake fa-2xl" style="color: rgb(99, 230, 190);"></i>
+                <i class="fa-solid fa-o fa-spin fa-2xs" style="color: rgb(177, 151, 252);"></i>
+            </div>
+        </div>
+
+        <div class="word-container">
+            <div class="word">
+                <i class="fa-solid fa-j fa-spin-pulse fa-xl" style="color: rgb(255, 212, 59);"></i>
+                <i class="fa-solid fa-a fa-sm fa-beat" style="color: rgb(177, 151, 252);"></i>
+                <i class="fa-solid fa-l fa-lg fa-flip" style="color: rgb(177, 151, 252);"></i>
+                <i class="fa-solid fa-a fa-sm fa-beat" style="color: rgb(177, 151, 252);"></i>
+                <i class="fa-solid fa-n fa-fade fa-2xl" style="color: rgb(177, 151, 252);"></i>
+                <i class="fa-solid fa-d fa-xs fa-fade" style="color: rgb(255, 212, 59);"></i>
+                <i class="fa-solid fa-o fa-spin fa-2xs" style="color: rgb(177, 151, 252);"></i>
+                <i class="fa-solid fa-n fa-fade fa-2xl" style="color: rgb(177, 151, 252);"></i>
+                <i class="fa-solid fa-i fa-bounce fa-xs" style="color: rgb(255, 212, 59);"></i>
+            </div>
+        </div>
+    </div>
+
+</body>
+<script src="https://kit.fontawesome.com/32cd81d193.js" crossorigin="anonymous"></script>
+</html>
